@@ -12,3 +12,8 @@ dependencies = [
     "uvicorn>=0.34.2",
     "python-multipart>=0.0.18",
 ]
+
+[tool.uv.workspace]
+members = [
+    "app",
+]
